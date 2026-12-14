@@ -1,0 +1,8 @@
+services:
+  backend:
+    build: .
+    container_name: sc-backend
+    network_mode: host
+    volumes:
+      - ${HOME}/supplychain/fabric/fabric-samples/test-network/organizations:/fabric/organizations:ro
+      - ./public:/app/public:ro

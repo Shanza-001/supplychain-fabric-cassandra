@@ -1,0 +1,20 @@
+name: supplychain-network
+version: "2.0.0"
+caliper:
+  blockchain: fabric
+channels:
+  - channelName: supplychannel
+    contracts:
+      - id: supplychain
+organizations:
+  - mspid: Org1MSP
+    identities:
+      certificates:
+        - name: 'User1'
+          clientPrivateKey:
+            path: '/workspace/identity/User1.key'
+          clientSignedCert:
+            path: '/workspace/identity/User1.pem'
+    connectionProfile:
+      path: '/workspace/identity/connection-org1.yaml'
+      discover: true

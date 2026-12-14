@@ -1,0 +1,31 @@
+test:
+  name: supplychain-benchmark
+  description: Hyperledger Fabric throughput and latency for the supply chain contract
+  workers:
+    type: local
+    number: 1
+  rounds:
+    - label: CreateProduct-10tps
+      txDuration: 30
+      rateControl: { type: fixed-rate, opts: { tps: 10 } }
+      workload: { module: workload/createProduct.js }
+    - label: CreateProduct-25tps
+      txDuration: 30
+      rateControl: { type: fixed-rate, opts: { tps: 25 } }
+      workload: { module: workload/createProduct.js }
+    - label: CreateProduct-50tps
+      txDuration: 30
+      rateControl: { type: fixed-rate, opts: { tps: 50 } }
+      workload: { module: workload/createProduct.js }
+    - label: GetProduct-50tps
+      txDuration: 30
+      rateControl: { type: fixed-rate, opts: { tps: 50 } }
+      workload: { module: workload/query.js, arguments: { fn: GetProduct } }
+    - label: GetProduct-100tps
+      txDuration: 30
+      rateControl: { type: fixed-rate, opts: { tps: 100 } }
+      workload: { module: workload/query.js, arguments: { fn: GetProduct } }
+    - label: GetProductHistory-50tps
+      txDuration: 30
+      rateControl: { type: fixed-rate, opts: { tps: 50 } }
+      workload: { module: workload/query.js, arguments: { fn: GetProductHistory } }

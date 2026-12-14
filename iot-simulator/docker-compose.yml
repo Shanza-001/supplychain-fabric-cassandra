@@ -1,0 +1,17 @@
+services:
+  producer:
+    build: .
+    container_name: iot-producer
+    command: python -u producer.py
+    networks: [scnet]
+
+  consumer:
+    build: .
+    container_name: iot-consumer
+    command: python -u consumer.py
+    networks: [scnet]
+
+networks:
+  scnet:
+    external: true
+    name: cassandra_scnet

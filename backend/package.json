@@ -1,0 +1,23 @@
+
+{
+
+  "name": "supplychain-backend",
+
+  "version": "1.0.0",
+
+  "main": "server.js",
+
+  "dependencies": {
+
+    "@grpc/grpc-js": "^1.10.0",
+
+    "@hyperledger/fabric-gateway": "^1.5.0",
+
+    "cassandra-driver": "^4.7.2",
+
+    "express": "^4.19.2"
+
+  }
+
+}
+
