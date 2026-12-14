@@ -1,5 +1,5 @@
 # Blockchain Supply Chain Traceability with Hyperledger Fabric and Multi-Datacenter Cassandra
-SE-315 Cloud Computing, Group 08 (Waniya Jahanzeb, Shanza Jamali)
+SE-315 Cloud Computing, Group 08 ( Shanza Jamali, Waniya Jahanzeb)
 
 Hyperledger Fabric records product custody (Manufacturer, Distributor, Retailer, Customer). Apache Cassandra, in two datacenters, stores IoT sensor readings delivered through Apache Kafka. A Node.js backend and a React dashboard tie them together.
 
